@@ -1,0 +1,22 @@
+{
+  "OUTNAME": "paper_code_03_interpretation_contrast_f0_v4",
+  "SEED": 42,
+  "SIGMA": 2.0,
+  "T_MAX": 0.2,
+  "N_PARTICLES": 1000000,
+  "ALPHA_LIST": [
+    0.0,
+    0.5
+  ],
+  "EPS_X": 0.0001,
+  "X0": 0.5,
+  "INIT_WIDTH": 0.02,
+  "L0": 0.001,
+  "NBINS_HIST": 40,
+  "G_A": 0.05,
+  "G_B": 1.05,
+  "NX_FPE": 700,
+  "FPE_METHOD": "BDF",
+  "drift": "f(x)=0",
+  "notes": "v4: same physics as v3, RW inner loop JIT-compiled with numba."
+}
